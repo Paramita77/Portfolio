@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Paramita Dutta | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: rgba(255,255,255,0.08);
+      --text: #e5e7eb;
+      --accent: #38bdf8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    h1, h2 {
+      margin-bottom: 20px;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+
+    .hero span {
+      color: var(--accent);
+    }
+
+    .hero-buttons {
+      margin-top: 25px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 28px;
+      background: var(--accent);
+      color: #000;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(56,189,248,0.4);
+    }
+
+    .socials {
+      margin-top: 20px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .socials a {
+      color: var(--text);
+      font-size: 1.4rem;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    /* ABOUT */
+    .about, .projects, .contact {
+      background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.03),
+        rgba(255,255,255,0.01)
+      );
+      border-radius: 30px;
+      margin-bottom: 40px;
+    }
+
+    .about-container {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .about-img img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--accent);
+      transition: 0.4s ease;
+      box-shadow: 0 0 30px rgba(56,189,248,0.4);
+    }
+
+    .about-img img:hover {
+      transform: scale(1.08) rotate(2deg);
+      box-shadow: 0 0 40px rgba(56,189,248,0.6);
+    }
+
+    /* SKILLS */
+    .skills {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .skill {
+      background: var(--card);
+      padding: 10px 20px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    /* PROJECTS */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 20px;
+      backdrop-filter: blur(12px);
+      transition: 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-8px);
+    }
+
+    /* CONTACT */
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      opacity: 0.6;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      section {
+        padding: 60px 6%;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .skills, .socials {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>Hi, I’m <span>PARAMITA DUTTA</span></h1>
+      <p>Frontend Developer (HTML, CSS, JavaScript)</p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="Paramita_Dutta_Resume.pdf" download class="btn">Download Resume</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>About Me</h2>
+
+    <div class="about-container">
+      <div class="about-img">
+        <img src="Profile .jpg.jpg" alt="Paramita Dutta">
+      </div>
+
+      <div>
+        <p>
+          I am a frontend developer with a strong foundation in HTML, CSS, and JavaScript.
+          I enjoy creating modern, responsive, and user-friendly web interfaces.
+          Currently, I am learning Python and exploring AI & Machine Learning.
+        </p>
+
+        <h3>Skills</h3>
+        <div class="skills">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">Python (Learning)</div>
+          <div class="skill">AI / ML (Beginner)</div>
+        </div>
+
+        <h3 style="margin-top:15px;">Languages</h3>
+        <div class="skills">
+          <div class="skill">English</div>
+          <div class="skill">Hindi</div>
+          <div class="skill">Bengali</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio using HTML, CSS & JS.</p>
+      </div>
+      <div class="project">
+        <h3>Todo App</h3>
+        <p>JavaScript todo app with local storage.</p>
+      </div>
+      <div class="project">
+        <h3>Landing Page</h3>
+        <p>Responsive landing page design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <button class="btn">Send Message</button>
+  </section>
+
+  <footer>
+    © 2026 Paramita Dutta. All rights reserved.
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll("section");
+    sections.forEach(sec => {
+      sec.style.opacity = 0;
+      sec.style.transform = "translateY(40px)";
+      sec.style.transition = "0.6s ease";
+    });
+
+    window.addEventListener("scroll", () => {
+      sections.forEach(sec => {
+        if (sec.getBoundingClientRect().top < window.innerHeight - 100) {
+          sec.style.opacity = 1;
+          sec.style.transform = "translateY(0)";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
